@@ -1,0 +1,19 @@
+{
+  "name": "pptx-quest",
+  "version": "1.0.0",
+  "description": "Convert Markdown to PowerPoint (.pptx) styled with the QUEST / Advanced Fusion Research Center template.",
+  "type": "module",
+  "bin": {
+    "md2pptx-quest": "scripts/md2pptx.mjs"
+  },
+  "scripts": {
+    "build": "node scripts/md2pptx.mjs examples/sample.md examples/sample.pptx",
+    "assets": "python3 scripts/generate_assets.py"
+  },
+  "keywords": ["pptx", "powerpoint", "markdown", "quest", "pptxgenjs", "slides", "template"],
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^18.0.4",
+    "pptxgenjs": "^4.0.1"
+  }
+}
